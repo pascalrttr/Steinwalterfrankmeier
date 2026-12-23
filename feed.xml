@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  RSS-Feed von stein walter frank meier
+  Adresse: https://steinwalter.de/feed.xml  (Datei liegt im Repo-Ordner direkt neben index.html)
+
+  NEUEN SONG EINPFLEGEN
+  1. Einen kompletten item-Block kopieren und ganz oben (vor dem bisher neuesten Eintrag) einfügen.
+  2. Anpassen: title, link, description, pubDate sowie die URLs bei enclosure und itunes:image.
+  3. guid nur einmal vergeben und danach nie mehr ändern, sonst erscheint der Song bei Abonnenten doppelt.
+  4. lastBuildDate im Kopf auf das Datum des neuen Eintrags setzen.
+  Hinweise: In URLs keine Leerzeichen oder Umlaute (Leerzeichen = %20, ü = %C3%BC), am einfachsten die MP3 vorher
+  ohne Leerzeichen benennen. length = Dateigröße in Bytes (Mac: Datei auswählen, Cmd+I, Zahl in Klammern ohne Punkte).
+  pubDate-Format: Fri, 26 Jun 2026 12:00:00 +0200
+
+  OFFEN
+  - pubDate ist aktuell das Einpflege-Datum. Gern durch das echte Veröffentlichungsdatum ersetzen.
+  - length="0" steht dort, wo mir die MP3 nicht vorlag. Dateigröße in Bytes eintragen (und ggf. itunes:duration ergänzen).
+  - Bei derben Texten im Kopf des Kanals die Zeile itunes:explicit mit dem Wert true ergänzen.
+-->
+<rss version="2.0"
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>stein walter frank meier</title>
+    <link>https://steinwalter.de/</link>
+    <atom:link href="https://steinwalter.de/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Linker Punkrock aus Hannover: Songs, Singles und Remixe von Stein Walter Frank Meier. Laut und klar gegen den Rechtsruck und die radikale Mitte.</description>
+    <language>de</language>
+    <copyright>© 2026 Stein Walter Frank Meier</copyright>
+    <lastBuildDate>Wed, 23 Dec 2026 14:50:00 +0100</lastBuildDate>
+    <image>
+      <url>https://steinwalter.de/NotwehrCover.jpeg</url>
+      <title>stein walter frank meier</title>
+      <link>https://steinwalter.de/</link>
+    </image>
+    <itunes:author>Stein Walter Frank Meier</itunes:author>
+    <itunes:image href="https://steinwalter.de/NotwehrCover.jpeg"/>
+    <itunes:category text="Music"/>
+
+    <item>
+      <title>Notwehr Turbo Remix</title>
+      <link>https://steinwalter.de/#single3</link>
+      <guid isPermaLink="false">swfm-notwehr-turbo-remix</guid>
+      <pubDate>Wed, 23 Dec 2026 14:50:00 +0100</pubDate>
+      <description>Remix von „Notwehr“ von Stein Walter Frank Meier. Anhören und kostenlos herunterladen auf steinwalter.de.</description>
+      <enclosure url="https://steinwalter.de/Notwehr_Remix_Master.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://steinwalter.de/Notwehr_Remix_Cover.png"/>
+    </item>
+
+    <item>
+      <title>Calzone</title>
+      <link>https://steinwalter.de/#ep</link>
+      <guid isPermaLink="false">swfm-calzone</guid>
+      <pubDate>Wed, 23 Dec 2026 14:49:00 +0100</pubDate>
+      <description>Track 4 der Notwehr EP (2026) von Stein Walter Frank Meier. Anhören und kostenlos herunterladen auf steinwalter.de.</description>
+      <enclosure url="https://steinwalter.de/04%20Calzone.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://steinwalter.de/notwehr-ep-cover.jpeg"/>
+    </item>
+
+    <item>
+      <title>Radikale Mitte</title>
+      <link>https://steinwalter.de/#ep</link>
+      <guid isPermaLink="false">swfm-radikale-mitte</guid>
+      <pubDate>Wed, 23 Dec 2026 14:48:00 +0100</pubDate>
+      <description>Track 1 der Notwehr EP (2026) von Stein Walter Frank Meier. Anhören und kostenlos herunterladen auf steinwalter.de.</description>
+      <enclosure url="https://steinwalter.de/01%20Radikale%20Mitte.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://steinwalter.de/notwehr-ep-cover.jpeg"/>
+    </item>
+
+    <item>
+      <title>Notwehr</title>
+      <link>https://steinwalter.de/#single2</link>
+      <guid isPermaLink="false">swfm-notwehr</guid>
+      <pubDate>Wed, 23 Dec 2026 14:47:00 +0100</pubDate>
+      <description>Single und Track 3 der Notwehr EP (2026) von Stein Walter Frank Meier. Anhören und kostenlos herunterladen auf steinwalter.de.</description>
+      <enclosure url="https://steinwalter.de/Notwehr.mp3" length="0" type="audio/mpeg"/>
+      <itunes:image href="https://steinwalter.de/NotwehrCover.jpeg"/>
+    </item>
+
+    <item>
+      <title>Rache für Dolly</title>
+      <link>https://steinwalter.de/#single1</link>
+      <guid isPermaLink="false">swfm-rache-fuer-dolly</guid>
+      <pubDate>Wed, 23 Dec 2026 14:46:00 +0100</pubDate>
+      <description>Single und Track 2 der Notwehr EP (2026) von Stein Walter Frank Meier. Anhören und kostenlos herunterladen auf steinwalter.de.</description>
+      <enclosure url="https://steinwalter.de/rache-fuer-dolly.mp3" length="2580813" type="audio/mpeg"/>
+      <itunes:duration>00:02:41</itunes:duration>
+      <itunes:image href="https://steinwalter.de/rache-dolly-cover.jpg"/>
+    </item>
+
+  </channel>
+</rss>
